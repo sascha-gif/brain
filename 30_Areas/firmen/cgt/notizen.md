@@ -2,6 +2,24 @@
 
 Neueste oben.
 
+## 2026-11-27 — Kontakte-Routine: ein neuer Kontakt (Woolworth)
+
+Vierzig Nachrichten aus `#kontakte`, eine davon neu seit dem 21.11.: Martin Lindegger hat am
+26.11. die Signatur von Sven Biernat gepostet. Ein Kontakt geschrieben, Zeile 257.
+
+**Neu (Zeile 257):** Sven Biernat, Head of Buying Department Procurement NF/ Stationery/Party/Toys,
+Woolworth GmbH, Sven.Biernat@woolworth.de, Telefon +49 2303 5938 568, Mobil +49 151 29208713,
+Mönninghoffs Feld 5, 59425 Unna. Firmenschreibweise, PLZ und Adressformat von den bestehenden
+Woolworth-Zeilen 220 und 221 übernommen; Spalte B zählt jetzt 3.
+
+**Auffälligkeiten.** Die beiden bestehenden Woolworth-Zeilen tragen in Spalte C „Herr", die
+Signatur von Biernat gibt keine Anrede her — Spalte C bleibt leer, geraten wird nicht. „i. V."
+vor dem Namen ist kein Namensteil. Die Adresse nennt kein Land, Spalte J kommt über die
+Vorwahl +49.
+
+**Weiter offen:** Zeile 253 (Marc Baumgartner, Lidl) — Saschas „nein ist marc.baumgartner@lidl.com"
+vom 18.11. ist noch nicht aufgelöst.
+
 ## 2026-11-21 — Kontakte-Routine: ein neuer Kontakt (Dehner)
 
 Neununddreißig Nachrichten aus `#kontakte`, eine davon neu seit dem 17.11.: Martin Lindegger

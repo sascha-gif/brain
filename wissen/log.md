@@ -289,3 +289,10 @@ Neununddreißig Slack-Nachrichten abgeglichen, eine neu: Jörg Frank (Dehner Gar
 Co. KG) in Zeile 256 der Lasche Kontakte. Alles andere war Dublette. Safelinks-Link in der
 Web-Zeile wieder über den Anzeigetext aufgelöst; Land über die Vorwahl abgeleitet.
 Quelle: Slack `#kontakte`, Tabelle CGT – Themenplanung, 21.11.2026.
+
+## [2026-11-27] ingest | Ein Kontakt aus #kontakte: Sven Biernat (Woolworth)
+
+Vierzig Slack-Nachrichten abgeglichen, eine neu: Sven Biernat (Woolworth GmbH) in Zeile 257 der
+Lasche Kontakte. Alles andere Dublette. Schreibweise und Adresse von den bestehenden
+Woolworth-Zeilen übernommen, Anrede bewusst leer gelassen.
+Quelle: Slack `#kontakte`, Tabelle CGT – Themenplanung, 27.11.2026.
