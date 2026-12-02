@@ -2,6 +2,25 @@
 
 Neueste oben.
 
+## 2026-12-02 — Kontakte-Routine: ein neuer Kontakt (AUDI)
+
+Einundvierzig Nachrichten aus `#kontakte`, eine davon neu seit dem 27.11.: Martin Lindegger hat
+am 01.12. die Signatur von Martina Bock gepostet. Ein Kontakt geschrieben, Zeile 258.
+
+**Neu (Zeile 258):** Martina Bock, Produkt-/ Lizenzmanagement, AOZ/ Collection, I/VA-P1,
+AUDI AG, martina.bock@audi.de, Telefon +49-841-89-37692, Mobil +49-152-57767696, Ingolstadt.
+AUDI stand bisher nicht in der Lasche, Spalte B zählt 1.
+
+**Entscheidungen.** Die Abteilungszeilen aus dem Firmenblock („AOZ/ Collection", „I/VA-P1")
+stehen wie bei der Commerzbank-Zeile 242 mit in Spalte F. Die Signatur nennt nur den Ort, keine
+Straße und keine PLZ — Spalte L enthält deshalb nur „Ingolstadt", Spalte K bleibt leer. Die
+Signatur führt zwei Webadressen (audi.com und audi-collection.com); beide stehen in Spalte M,
+weil die zweite zum Bereich Collection gehört und Weglassen Information kosten würde. Land über
+die Vorwahl +49.
+
+**Weiter offen:** Zeile 253 (Marc Baumgartner, Lidl) — Saschas „nein ist marc.baumgartner@lidl.com"
+vom 18.11. ist noch nicht aufgelöst.
+
 ## 2026-11-27 — Kontakte-Routine: ein neuer Kontakt (Woolworth)
 
 Vierzig Nachrichten aus `#kontakte`, eine davon neu seit dem 21.11.: Martin Lindegger hat am

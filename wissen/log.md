@@ -296,3 +296,10 @@ Vierzig Slack-Nachrichten abgeglichen, eine neu: Sven Biernat (Woolworth GmbH) i
 Lasche Kontakte. Alles andere Dublette. Schreibweise und Adresse von den bestehenden
 Woolworth-Zeilen übernommen, Anrede bewusst leer gelassen.
 Quelle: Slack `#kontakte`, Tabelle CGT – Themenplanung, 27.11.2026.
+
+## [2026-12-02] ingest | Ein Kontakt aus #kontakte: Martina Bock (AUDI AG)
+
+Einundvierzig Slack-Nachrichten abgeglichen, eine neu: Martina Bock (AUDI AG) in Zeile 258 der
+Lasche Kontakte. Alles andere Dublette. Abteilungszeilen in Spalte F, nur Ort ohne PLZ in der
+Adresse, zwei Webadressen in Spalte M.
+Quelle: Slack `#kontakte`, Tabelle CGT – Themenplanung, 02.12.2026.
