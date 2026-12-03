@@ -2,6 +2,23 @@
 
 Neueste oben.
 
+## 2026-12-03 — Kontakte-Routine: ein neuer Kontakt (Škoda)
+
+Zweiundvierzig Nachrichten aus `#kontakte`, eine davon neu seit gestern: Martin Lindegger hat
+am 02.12. die Signatur von Brigitta Bruns gepostet. Ein Kontakt geschrieben, Zeile 259.
+
+**Neu (Zeile 259):** Brigitta Bruns, Marketing / Sponsoring & Events (VM/L), Škoda Auto
+Deutschland GmbH, brigitta.bruns@skoda-auto.de, Telefon +49 6150 133 331,
+Mobil +49 173 652 4262, Max-Planck-Str. 3-5, 64331 Weiterstadt. Škoda stand bisher nicht in der
+Lasche, Spalte B zählt 1.
+
+**Entscheidungen.** Firmenname mit Hatschek geschrieben, so wie in der Signatur. Zwei
+Webadressen (skoda-auto.de und skoda-storyboard.de) stehen wie gestern bei AUDI beide in
+Spalte M. Land über die Vorwahl +49, die Adresse nennt keins.
+
+**Weiter offen:** Zeile 253 (Marc Baumgartner, Lidl) — Saschas „nein ist marc.baumgartner@lidl.com"
+vom 18.11. ist noch nicht aufgelöst.
+
 ## 2026-12-02 — Kontakte-Routine: ein neuer Kontakt (AUDI)
 
 Einundvierzig Nachrichten aus `#kontakte`, eine davon neu seit dem 27.11.: Martin Lindegger hat

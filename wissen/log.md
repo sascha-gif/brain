@@ -303,3 +303,10 @@ Einundvierzig Slack-Nachrichten abgeglichen, eine neu: Martina Bock (AUDI AG) in
 Lasche Kontakte. Alles andere Dublette. Abteilungszeilen in Spalte F, nur Ort ohne PLZ in der
 Adresse, zwei Webadressen in Spalte M.
 Quelle: Slack `#kontakte`, Tabelle CGT – Themenplanung, 02.12.2026.
+
+## [2026-12-03] ingest | Ein Kontakt aus #kontakte: Brigitta Bruns (Škoda)
+
+Zweiundvierzig Slack-Nachrichten abgeglichen, eine neu: Brigitta Bruns (Škoda Auto Deutschland
+GmbH) in Zeile 259 der Lasche Kontakte. Alles andere Dublette. Firmenname mit Hatschek wie in
+der Signatur, beide Webadressen in Spalte M.
+Quelle: Slack `#kontakte`, Tabelle CGT – Themenplanung, 03.12.2026.
