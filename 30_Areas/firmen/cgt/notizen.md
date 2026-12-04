@@ -2,6 +2,26 @@
 
 Neueste oben.
 
+## 2026-12-04 — Kontakte-Routine: ein neuer Kontakt (MULTIFIT)
+
+Dreiundvierzig Nachrichten aus `#kontakte`, eine davon neu seit gestern: Martin Lindegger hat
+am 03.12. die Signatur von Katharina Löhr gepostet. Ein Kontakt geschrieben, Zeile 260.
+
+**Neu (Zeile 260):** Katharina Löhr, Vice President Non-Food Range Management, Commercial,
+MULTIFIT Tiernahrungs GmbH, Katharina.Loehr@fressnapf.com, Mobil +49 1522 65 34 218,
+Westpreußenstraße 32-38, D-47809 Krefeld. MULTIFIT stand bisher nicht in der Lasche, Spalte B
+zählt 1.
+
+**Auffälligkeiten.** Die Signatur nennt nur eine Mobilnummer, Spalte H bleibt leer. Firma laut
+Signatur ist die MULTIFIT Tiernahrungs GmbH, die Mailadresse läuft über fressnapf.com — beides
+gehört zur Fressnapf-Gruppe, eingetragen ist die Firma aus der Signatur. Die Webzeile kam als
+`www.http://fressnapf.com` an, ein Slack-Artefakt aus „www." plus verlinktem Anzeigetext; in
+Spalte M steht `www.fressnapf.com`. „i.V." vor dem Namen ist kein Namensteil. Land über die
+Vorwahl +49.
+
+**Weiter offen:** Zeile 253 (Marc Baumgartner, Lidl) — Saschas „nein ist marc.baumgartner@lidl.com"
+vom 18.11. ist noch nicht aufgelöst.
+
 ## 2026-12-03 — Kontakte-Routine: ein neuer Kontakt (Škoda)
 
 Zweiundvierzig Nachrichten aus `#kontakte`, eine davon neu seit gestern: Martin Lindegger hat

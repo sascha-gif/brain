@@ -310,3 +310,10 @@ Zweiundvierzig Slack-Nachrichten abgeglichen, eine neu: Brigitta Bruns (Škoda A
 GmbH) in Zeile 259 der Lasche Kontakte. Alles andere Dublette. Firmenname mit Hatschek wie in
 der Signatur, beide Webadressen in Spalte M.
 Quelle: Slack `#kontakte`, Tabelle CGT – Themenplanung, 03.12.2026.
+
+## [2026-12-04] ingest | Ein Kontakt aus #kontakte: Katharina Löhr (MULTIFIT)
+
+Dreiundvierzig Slack-Nachrichten abgeglichen, eine neu: Katharina Löhr (MULTIFIT Tiernahrungs
+GmbH) in Zeile 260 der Lasche Kontakte. Alles andere Dublette. Nur Mobilnummer in der Signatur,
+Webzeile als Slack-Artefakt `www.http://fressnapf.com` bereinigt.
+Quelle: Slack `#kontakte`, Tabelle CGT – Themenplanung, 04.12.2026.
