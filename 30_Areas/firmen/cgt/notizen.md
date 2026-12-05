@@ -2,6 +2,25 @@
 
 Neueste oben.
 
+## 2026-12-05 — Kontakte-Routine: ein neuer Kontakt (Takko)
+
+Vierundvierzig Nachrichten aus `#kontakte`, eine davon neu seit gestern: Thomas hat am 04.12.
+die Signatur von Jörg Bröskamp gepostet. Ein Kontakt geschrieben, Zeile 261.
+
+**Neu (Zeile 261):** Jörg Bröskamp, Head of Product Management, Takko Holding GmbH,
+Telefon +49 2504 923 243, Mobil +49 172 531 525 8, Alfred-Krupp-Sraße 21, 48291 Telgte.
+Takko stand bisher nicht in der Lasche, Spalte B zählt 1.
+
+**Auffälligkeiten.** Die Signatur nennt **keine E-Mail-Adresse** — Spalte G bleibt leer, die
+Dublettenprüfung lief über Name und Firma. Die Faxnummer (+49 2504 923 277) hat in der
+aufbereiteten Struktur keine Spalte und ist nicht eingetragen. Die Straße steht in der Signatur
+als „Alfred-Krupp-Sraße 21", vermutlich ein Tippfehler für Alfred-Krupp-Straße; übernommen ist
+die Schreibweise der Quelle, korrigiert gehört das in Pipedrive. Geschäftsführer-, Handelsregister-
+und USt-Zeilen sind Pflichtangaben der Signatur, kein Kontaktinhalt, und bleiben draußen.
+
+**Weiter offen:** Zeile 253 (Marc Baumgartner, Lidl) — Saschas „nein ist marc.baumgartner@lidl.com"
+vom 18.11. ist noch nicht aufgelöst.
+
 ## 2026-12-04 — Kontakte-Routine: ein neuer Kontakt (MULTIFIT)
 
 Dreiundvierzig Nachrichten aus `#kontakte`, eine davon neu seit gestern: Martin Lindegger hat

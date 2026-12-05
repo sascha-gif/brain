@@ -317,3 +317,11 @@ Dreiundvierzig Slack-Nachrichten abgeglichen, eine neu: Katharina Löhr (MULTIFI
 GmbH) in Zeile 260 der Lasche Kontakte. Alles andere Dublette. Nur Mobilnummer in der Signatur,
 Webzeile als Slack-Artefakt `www.http://fressnapf.com` bereinigt.
 Quelle: Slack `#kontakte`, Tabelle CGT – Themenplanung, 04.12.2026.
+
+## [2026-12-05] ingest | Ein Kontakt aus #kontakte: Jörg Bröskamp (Takko)
+
+Vierundvierzig Slack-Nachrichten abgeglichen, eine neu: Jörg Bröskamp (Takko Holding GmbH) in
+Zeile 261 der Lasche Kontakte. Alles andere Dublette. Erste Zeile ohne E-Mail-Adresse — die
+Dublettenprüfung lief über Name und Firma; Fax hat keine Spalte, Straßen-Tippfehler der Quelle
+übernommen und notiert.
+Quelle: Slack `#kontakte`, Tabelle CGT – Themenplanung, 05.12.2026.
