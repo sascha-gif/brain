@@ -2,6 +2,32 @@
 
 Neueste oben.
 
+## 2026-12-12 — Kontakte-Routine: drei neue Kontakte (ALDI)
+
+Achtundvierzig Nachrichten aus `#kontakte`, vier davon neu seit dem 05.12.: Thomas hat am
+11.12. vier ALDI-Signaturen nachgereicht. Drei Kontakte geschrieben, Zeilen 262–264, eine war
+Dublette.
+
+**Neu:**
+
+| Zeile | Person | Firma |
+|---|---|---|
+| 262 | Gil-Philipp Nicklas | ALDI Einkauf SE & Co. oHG |
+| 263 | Saffie Mbye | ALDI International Services SE & Co. oHG |
+| 264 | Ina Schmidt | ALDI International Services SE & Co. oHG |
+
+**Dublette:** Niklas Martin (ALDI Einkauf), steht schon in Zeile 245 — gleiche Signatur, erneut
+gepostet.
+
+**Auffälligkeiten.** Saffie Mbye hat keine E-Mail-Adresse in der Signatur (Dublettenprüfung über
+Name und Firma), Ina Schmidt keine Telefonnummer. Schmidts Mailadresse läuft über aldi-sued.com,
+obwohl die Firma ALDI International Services SE & Co. oHG heißt — das ist bei Charles McNally
+(Zeile 252) genauso und bleibt so stehen. Nicklas' Signatur nennt kein Land; Adresse und
+Schreibweise sind von den bestehenden ALDI-Einkauf-Zeilen übernommen, Land über die Vorwahl.
+
+**Weiter offen:** Zeile 253 (Marc Baumgartner, Lidl) — Saschas „nein ist marc.baumgartner@lidl.com"
+vom 18.11. ist noch nicht aufgelöst.
+
 ## 2026-12-05 — Kontakte-Routine: ein neuer Kontakt (Takko)
 
 Vierundvierzig Nachrichten aus `#kontakte`, eine davon neu seit gestern: Thomas hat am 04.12.

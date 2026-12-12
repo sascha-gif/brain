@@ -325,3 +325,11 @@ Zeile 261 der Lasche Kontakte. Alles andere Dublette. Erste Zeile ohne E-Mail-Ad
 Dublettenprüfung lief über Name und Firma; Fax hat keine Spalte, Straßen-Tippfehler der Quelle
 übernommen und notiert.
 Quelle: Slack `#kontakte`, Tabelle CGT – Themenplanung, 05.12.2026.
+
+## [2026-12-12] ingest | Drei Kontakte aus #kontakte: Nicklas, Mbye, Schmidt (ALDI)
+
+Achtundvierzig Slack-Nachrichten abgeglichen, vier neu, davon eine Dublette (Niklas Martin,
+Zeile 245). Drei Kontakte in die Zeilen 262–264 der Lasche Kontakte geschrieben: Gil-Philipp
+Nicklas (ALDI Einkauf), Saffie Mbye und Ina Schmidt (ALDI International Services). Mbye ohne
+E-Mail, Schmidt ohne Telefon.
+Quelle: Slack `#kontakte`, Tabelle CGT – Themenplanung, 12.12.2026.
