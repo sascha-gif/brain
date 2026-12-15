@@ -333,3 +333,11 @@ Zeile 245). Drei Kontakte in die Zeilen 262–264 der Lasche Kontakte geschriebe
 Nicklas (ALDI Einkauf), Saffie Mbye und Ina Schmidt (ALDI International Services). Mbye ohne
 E-Mail, Schmidt ohne Telefon.
 Quelle: Slack `#kontakte`, Tabelle CGT – Themenplanung, 12.12.2026.
+
+## [2026-12-15] ingest | Ein Kontakt aus #kontakte: Sandra See (DAS FUTTERHAUS)
+
+Fünfundvierzig Slack-Nachrichten abgeglichen, eine neu: Sandra See (DAS FUTTERHAUS – Franchise
+GmbH & Co. KG) in Zeile 265 der Lasche Kontakte. Alles andere Dublette. Spalte J bleibt leer,
+weil die Adresse kein Land nennt und die Nummer national geschrieben ist — dritter Fall dieser
+Art, der Erweiterungsvorschlag für `laender.py` steht weiter offen.
+Quelle: Slack `#kontakte`, Tabelle CGT – Themenplanung, 15.12.2026.

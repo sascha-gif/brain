@@ -2,6 +2,29 @@
 
 Neueste oben.
 
+## 2026-12-15 — Kontakte-Routine: ein neuer Kontakt (DAS FUTTERHAUS)
+
+Fünfundvierzig Nachrichten aus `#kontakte`, eine davon neu seit dem 11.12.: Martin Lindegger hat
+am 14.12. die Signatur von Sandra See gepostet. Ein Kontakt geschrieben, Zeile 265.
+
+**Neu (Zeile 265):** Sandra See, Koordinatorin Sortimentspräsentation Category Management,
+DAS FUTTERHAUS – Franchise GmbH & Co. KG, Sandra.see@futterhaus.com, Telefon 04121 43 97-524,
+Ramskamp 87, 25337 Elmshorn. DAS FUTTERHAUS stand bisher nicht in der Lasche, Spalte B zählt 1.
+
+**Spalte J bleibt leer — zum dritten Mal.** `laender.py` nimmt den ausgeschriebenen Landesnamen
+aus der Adresse, sonst die Vorwahl. Die Signatur nennt kein Land, und die Nummer steht in
+nationaler Schreibweise (`04121 …`, kein `+49`), also gibt das Werkzeug nichts her und die
+Spalte bleibt nach Regel J leer. Dasselbe Muster wie bei Nasrin Shaikh (Zeile 242) und Moritz
+Freitag (Zeile 244). Vorschlag steht weiter offen: `laender.py` um zwei Fälle erweitern —
+fünfstellige deutsche PLZ in der Adresse und führende 0 plus deutsche Ortsvorwahl in der Nummer.
+Bis zur Freigabe wird nichts geraten.
+
+**Auffälligkeit.** Die Mailadresse läuft über `futterhaus.com`, die Website steht als
+`futterhaus.de` in der Signatur — beides so übernommen, wie es dort steht.
+
+**Weiter offen:** Zeile 253 (Marc Baumgartner, Lidl) — Saschas „nein ist marc.baumgartner@lidl.com"
+vom 18.11. ist noch nicht aufgelöst.
+
 ## 2026-12-12 — Kontakte-Routine: drei neue Kontakte (ALDI)
 
 Achtundvierzig Nachrichten aus `#kontakte`, vier davon neu seit dem 05.12.: Thomas hat am
