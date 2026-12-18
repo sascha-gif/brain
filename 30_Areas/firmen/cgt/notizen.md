@@ -2,6 +2,25 @@
 
 Neueste oben.
 
+## 2026-12-18 — Kontakte-Routine: ein neuer Kontakt (Kaufland)
+
+Fünfundvierzig Nachrichten aus `#kontakte`, eine davon neu seit dem 16.12.: Thomas hat am 17.12.
+die Signatur von Luisa Manzo gepostet. Ein Kontakt geschrieben, Zeile 266. Der Post vom 16.12.
+(Marie-Lena Niggemeier, TJX) war eine Dublette zu Zeile 204.
+
+**Neu (Zeile 266):** Luisa Manzo, EK INT./NF/TEXTIL/Konfektion/Marke/Lizenz, Kaufland Stiftung
+& Co. KG, luisa.manzo@kaufland.com, Telefon +497132946674, Postfach 12 53, 74149 Neckarsulm.
+Kaufland stand bisher nicht in der Lasche, Spalte B zählt 1.
+
+**Auffälligkeiten.** Die Signatur nennt statt einer Hausanschrift nur ein **Postfach** — so
+übernommen, eine Straße wird nicht erfunden. Der einzige Link in der Signatur ist der
+Datenschutzhinweis über Outlook-Safelinks, keine Firmenwebsite; Spalte M bleibt deshalb leer.
+Rechtsform-, Sitz- und Registergerichtszeilen sind Pflichtangaben, kein Kontaktinhalt.
+
+**Weiter offen:** Zeile 253 (Marc Baumgartner, Lidl) — Saschas „nein ist marc.baumgartner@lidl.com"
+vom 18.11. ist noch nicht aufgelöst. Ebenso der Vorschlag, `laender.py` um deutsche PLZ und
+nationale Rufnummern zu erweitern (drei leere Felder in Spalte J).
+
 ## 2026-12-15 — Kontakte-Routine: ein neuer Kontakt (DAS FUTTERHAUS)
 
 Fünfundvierzig Nachrichten aus `#kontakte`, eine davon neu seit dem 11.12.: Martin Lindegger hat

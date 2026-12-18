@@ -341,3 +341,10 @@ GmbH & Co. KG) in Zeile 265 der Lasche Kontakte. Alles andere Dublette. Spalte J
 weil die Adresse kein Land nennt und die Nummer national geschrieben ist — dritter Fall dieser
 Art, der Erweiterungsvorschlag für `laender.py` steht weiter offen.
 Quelle: Slack `#kontakte`, Tabelle CGT – Themenplanung, 15.12.2026.
+
+## [2026-12-18] ingest | Ein Kontakt aus #kontakte: Luisa Manzo (Kaufland)
+
+Fünfundvierzig Slack-Nachrichten abgeglichen, eine neu: Luisa Manzo (Kaufland Stiftung & Co. KG)
+in Zeile 266 der Lasche Kontakte. Der TJX-Post vom 16.12. war Dublette zu Zeile 204. Adresse nur
+als Postfach vorhanden, Spalte M leer (einziger Link ist ein Datenschutzhinweis).
+Quelle: Slack `#kontakte`, Tabelle CGT – Themenplanung, 18.12.2026.
